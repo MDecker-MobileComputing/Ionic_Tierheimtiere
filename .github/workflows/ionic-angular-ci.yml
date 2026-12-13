@@ -3,11 +3,13 @@ name: Ionic Angular CI
 on:
   push:
     branches: [ master ]
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
+    
     steps:
     - name: Code auschecken
       uses: actions/checkout@v7 # neueste Version siehe https://github.com/actions/checkout/releases
