@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Tierheimtiere</string>
-    <string name="title_activity_main">Tierheimtiere</string>
-    <string name="package_name">de.mide.ionic.tierheimtiere</string>
-    <string name="custom_url_scheme">de.mide.ionic.tierheimtiere</string>
-</resources>

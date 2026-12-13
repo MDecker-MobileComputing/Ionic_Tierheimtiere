@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { IonicModule } from '@ionic/angular';
+import { RouterModule } from '@angular/router';
 
-
+import { Tab2PageModule } from './tab2.module';
 import { Tab2Page } from './tab2.page';
 
 describe('Tab2Page', () => {
@@ -10,8 +10,7 @@ describe('Tab2Page', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [Tab2Page],
-      imports: [IonicModule.forRoot()]
+      imports: [Tab2PageModule, RouterModule.forRoot([])]
     }).compileComponents();
 
     fixture = TestBed.createComponent(Tab2Page);
