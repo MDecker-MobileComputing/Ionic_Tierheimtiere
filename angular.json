@@ -38,6 +38,14 @@
             "scripts": []
           },
           "configurations": {
+            "github-pages": {
+              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_Tierheimtiere/",
+              "outputPath": {
+                "base": "docs",
+                "browser": ""
+              },
+              "sourceMap": true
+            },            
             "production": {
               "budgets": [
                 {
@@ -120,7 +128,8 @@
   "cli": {
     "schematicCollections": [
       "@ionic/angular-toolkit"
-    ]
+    ],
+    "analytics": "2ef82b4d-2109-41ba-8ed6-d90566ba59ae"
   },
   "schematics": {
     "@ionic/angular-toolkit:component": {
